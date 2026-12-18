@@ -36,7 +36,8 @@
   margin-bottom: 10px;
 }
 
-.pub-title a {
+.pub-title a,
+.pub-title a:visited {
   color: #333;
   text-decoration: none;
 }
@@ -86,6 +87,10 @@
   text-decoration: none;
 }
 
+.pub-button:visited {
+  color: #fff;
+}
+
 .pub-button:hover {
   background: #555;
   border-color: #555;
@@ -93,12 +98,26 @@
   text-decoration: none;
 }
 
-.pub-button-secondary {
+.pub-button-secondary,
+.pub-button-secondary:visited {
   background: transparent;
   color: #333;
 }
 
 .pub-button-secondary:hover {
   background: #333;
+  border-color: #333;
   color: #fff;
+}
+
+/* No lingering ring after a mouse click; keep one for keyboard users */
+.pub-button:focus:not(:focus-visible),
+.pub-title a:focus:not(:focus-visible) {
+  outline: none;
+}
+
+.pub-button:focus-visible,
+.pub-title a:focus-visible {
+  outline: 2px solid #333;
+  outline-offset: 2px;
 }
