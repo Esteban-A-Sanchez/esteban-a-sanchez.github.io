@@ -33,9 +33,6 @@ collections:
   articles:
     output: true
     permalink: /articles/:path/
-  fiction:
-    output: true
-    permalink: /fiction/:path/
   publications:
     output: false
 
