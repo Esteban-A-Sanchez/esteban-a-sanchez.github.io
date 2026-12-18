@@ -36,6 +36,8 @@ collections:
   fiction:
     output: true
     permalink: /fiction/:path/
+  publications:
+    output: false
 
 # Exclude from processing.
 # The following items will not be processed, by default.
