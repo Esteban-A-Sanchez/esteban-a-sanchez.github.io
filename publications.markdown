@@ -16,7 +16,7 @@ permalink: /publications/
     </h2>
     <p class="pub-authors">{{ pub.authors }}</p>
     <p class="pub-venue">
-      <em>{{ pub.journal }}</em>{% if pub.status %} · {{ pub.status }}{% elsif pub.year %} · {{ pub.year }}{% endif %}
+      <em>{{ pub.journal }}</em>{% if pub.volume %} {{ pub.volume }}{% endif %}{% if pub.status %} · {{ pub.status }}{% elsif pub.year %} · {{ pub.year }}{% endif %}
     </p>
     {% assign abstract = pub.content | strip %}
     {% if abstract != "" %}
@@ -25,7 +25,7 @@ permalink: /publications/
     {% if pub.link or pub.pdf %}
     <div class="pub-actions">
       {% if pub.link %}<a class="pub-button" href="{{ pub.link }}" target="_blank" rel="noopener">View paper</a>{% endif %}
-      {% if pub.pdf %}<a class="pub-button pub-button-secondary" href="{{ pub.pdf | relative_url }}" download>Download PDF</a>{% endif %}
+      {% if pub.pdf %}{% if pub.pdf contains "://" %}{% assign pdf_url = pub.pdf %}{% else %}{% assign pdf_url = pub.pdf | relative_url %}{% endif %}<a class="pub-button pub-button-secondary" href="{{ pdf_url }}" download>Download PDF</a>{% endif %}
     </div>
     {% endif %}
   </article>
