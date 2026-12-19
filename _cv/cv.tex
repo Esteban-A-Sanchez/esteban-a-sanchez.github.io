@@ -1,0 +1,195 @@
+\documentclass[10pt, a4paper]{article}
+
+% Packages
+\usepackage[left=0.75in, right=0.75in, top=0.7in, bottom=0.7in]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage[T1]{fontenc}
+\usepackage{mathptmx} % Times
+
+% Formatting
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlist{nosep}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    urlcolor=black,
+    citecolor=black,
+    pdftitle={Esteban Sanchez -- Curriculum Vitae},
+    pdfauthor={Esteban Sanchez}
+}
+
+% Main sections: bold uppercase with a rule
+\titleformat{\section}{\large\bfseries}{}{0pt}{\MakeUppercase}[\titlerule]
+\titlespacing*{\section}{0pt}{10pt}{4pt}
+
+% Subsections: small bold uppercase, no rule
+\titleformat{\subsection}{\small\bfseries}{}{0pt}{\MakeUppercase}
+\titlespacing*{\subsection}{0pt}{6pt}{2pt}
+
+% One list style for the whole CV
+\newlist{cvlist}{itemize}{1}
+\setlist[cvlist]{label=\textbullet, leftmargin=12pt, itemsep=1pt, parsep=0pt, topsep=2pt}
+
+% Entry: #1 institution/role, #2 dates, #3 subtitle, #4 body
+\newcommand{\entry}[4]{%
+    \noindent
+    \begin{minipage}[t]{0.72\textwidth}\textbf{#1}\end{minipage}%
+    \hfill
+    \begin{minipage}[t]{0.26\textwidth}\raggedleft\small #2\end{minipage}\par
+    \vspace{0.5pt}
+    \noindent\textit{#3}\par
+    #4
+    \vspace{5pt}%
+}
+
+% Dated line: text in a left column, date in its own right column
+\newcommand{\dated}[2]{%
+    \begin{minipage}[t]{0.78\linewidth}\raggedright #1\end{minipage}%
+    \hfill
+    \begin{minipage}[t]{0.2\linewidth}\raggedleft\small #2\end{minipage}%
+}
+
+\begin{document}
+
+% ------------------------------------------------------------------
+% Header
+\begin{center}
+    {\small\scshape Curriculum Vitae}\\[3pt]
+    {\Large\textbf{Esteban Sanchez}}\\[4pt]
+    \small
+    Faculty of Linguistics, Philology and Phonetics, University of Oxford\\
+    Schwarzman Centre for the Humanities, Radcliffe Observatory Quarter, Woodstock Road, Oxford OX2 6GG\\
+    \href{mailto:esteban.sanchez@ling-phil.ox.ac.uk}{esteban.sanchez@ling-phil.ox.ac.uk}
+    \quad$\cdot$\quad
+    \href{https://esteban-a-sanchez.github.io}{esteban-a-sanchez.github.io}\\[3pt]
+    {\footnotesize\textit{Last updated: December 2026}}
+\end{center}
+
+% ------------------------------------------------------------------
+\section*{General Information}
+
+\subsection*{Education}
+
+\entry{University of Oxford}{Oct 2026 -- present}
+{DPhil in Linguistics, Philology and Phonetics}
+{
+\begin{cvlist}
+    \item Provisional thesis title: \textit{Metaphorical Content, Logical Form and Discourse Relations}
+    \item Supervisors: Daniel Altshuler and Matthew Husband
+\end{cvlist}
+}
+
+\entry{University of Oxford}{Oct 2023 -- Jun 2025}
+{MPhil in Linguistics, Philology and Phonetics (Distinction)}
+{
+\begin{cvlist}
+    \item Thesis: \textit{Extended Metaphor: Relating Metaphors in Discourse}
+    \item Supervisor: Daniel Altshuler
+\end{cvlist}
+}
+
+\entry{Amherst College}{Sep 2019 -- May 2023}
+{BA in Mathematics and Computer Science}
+{}
+
+\subsection*{Research Interests}
+
+{\raggedright Semantics; pragmatics; philosophy of language; discourse coherence;
+metaphor and literary language; context-sensitivity; the semantics\slash pragmatics
+distinction; psycholinguistics\par}
+
+\subsection*{Fellowships and Awards}
+
+\begin{cvlist}
+    \item \dated{Clarendon Scholarship, University of Oxford}{2026 -- present}
+    \item \dated{John Woodruff Simpson 1871 Fellowship, Amherst College}{2026 -- present}
+    \item \dated{Evan Carroll Commager Fellowship, Amherst College}{2024 -- 2025}
+    \item \dated{Phi Beta Kappa, Massachusetts Beta Chapter}{2023}
+\end{cvlist}
+
+\subsection*{Other Employment}
+
+\begin{cvlist}
+    \item \dated{Software Development Engineer, Amazon}{2025 -- 2026}
+    \item \dated{Software engineering intern, Amazon}{2022 -- 2024}
+    \item \dated{Software engineering intern, UtilityAPI}{2021}
+\end{cvlist}
+
+% ------------------------------------------------------------------
+\section*{Publications}
+
+\subsection*{Journal Articles}
+
+\begin{cvlist}
+    \item Sanchez, Esteban. 2026. Extended metaphor, discourse relations, and metaphorical
+          content. \textit{Semantics and Pragmatics} 19(6).
+          \href{https://doi.org/10.3765/sp.19.6}{https://doi.org/10.3765/sp.19.6}
+\end{cvlist}
+
+% Uncomment when there is something to list:
+% \subsection*{Under Review}
+% \begin{cvlist}
+%     \item Sanchez, Esteban. Title of paper. Submitted to \textit{Journal}.
+% \end{cvlist}
+%
+% \subsection*{In Preparation}
+% \begin{cvlist}
+%     \item Sanchez, Esteban. Title of paper. Planned submission to \textit{Journal}.
+% \end{cvlist}
+
+% ------------------------------------------------------------------
+\section*{Presentations}
+
+% Uncomment when there is something to list:
+% \subsection*{Invited Talks}
+% \begin{cvlist}
+%     \item \dated{Title of talk. \textit{Series or event}, Institution.}{Mon YYYY}
+% \end{cvlist}
+
+\subsection*{Conference Presentations}
+
+\begin{cvlist}
+    \item \dated{Sanchez, Esteban. Extended metaphor: Relating metaphors in discourse. \textit{LingO: Oxford Postgraduate Conference in Linguistics}, University of Oxford.}{Jun 2025}
+\end{cvlist}
+
+% Uncomment when there is something to list:
+% \subsection*{Workshops and Colloquia}
+% \begin{cvlist}
+%     \item \dated{Title of talk. \textit{Workshop or colloquium name}, Institution.}{Mon YYYY}
+% \end{cvlist}
+%
+% \subsection*{Posters}
+% \begin{cvlist}
+%     \item \dated{Title of poster. \textit{Conference name}, Institution.}{Mon YYYY}
+% \end{cvlist}
+
+% ------------------------------------------------------------------
+\section*{Teaching and Service}
+
+\subsection*{Teaching}
+
+\begin{cvlist}
+    \item \dated{Prelims Semantics and Pragmatics, University of Oxford}{2026 -- 2027}
+\end{cvlist}
+
+\subsection*{Reviewing}
+
+\begin{cvlist}
+    \item \textit{Linguistics and Philosophy}
+\end{cvlist}
+
+% ------------------------------------------------------------------
+\section*{Skills}
+
+\begin{cvlist}
+    \item \textbf{Languages:} English (native), Spanish (B1)
+    \item \textbf{Programming:} Python, Java, JavaScript/TypeScript, Kotlin, \LaTeX
+\end{cvlist}
+
+\end{document}
