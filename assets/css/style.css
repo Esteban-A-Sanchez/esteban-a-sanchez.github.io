@@ -18,6 +18,7 @@
 .pub-card {
   display: flex;
   flex-direction: column;
+  min-width: 0;
   background: #f9f9f9;
   padding: 20px;
   border-radius: 10px;
@@ -123,6 +124,11 @@
 }
 
 /* Cite (BibTeX) panel */
+.pub-cite {
+  min-width: 0;
+  max-width: 100%;
+}
+
 .pub-cite[open] {
   flex-basis: 100%;
 }
@@ -137,9 +143,13 @@
   display: none;
 }
 
-.pub-cite[open] summary {
-  background: #333;
-  color: #fff;
+.pub-cite .pub-cite-open,
+.pub-cite[open] .pub-cite-closed {
+  display: none;
+}
+
+.pub-cite[open] .pub-cite-open {
+  display: inline;
 }
 
 .pub-cite-panel {
@@ -154,8 +164,10 @@
   border-radius: 6px;
   padding: 10px 12px;
   margin: 0 0 8px;
-  overflow-x: auto;
-  white-space: pre;
+  max-width: 100%;
+  box-sizing: border-box;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
 }
 
 .pub-copy {

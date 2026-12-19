@@ -28,7 +28,7 @@ permalink: /publications/
       {% if pub.pdf %}{% if pub.pdf contains "://" %}{% assign pdf_url = pub.pdf %}{% else %}{% assign pdf_url = pub.pdf | relative_url %}{% endif %}<a class="pub-button pub-button-secondary" href="{{ pdf_url }}" download>Download PDF</a>{% endif %}
       {% if pub.bibtex %}
       <details class="pub-cite">
-        <summary class="pub-button pub-button-secondary">Cite</summary>
+        <summary class="pub-button pub-button-secondary"><span class="pub-cite-closed">Cite</span><span class="pub-cite-open">Close &#x2715;</span></summary>
         <div class="pub-cite-panel">
           <pre class="pub-bibtex">{{ pub.bibtex | strip | escape }}</pre>
           <button type="button" class="pub-button pub-copy">Copy BibTeX</button>
