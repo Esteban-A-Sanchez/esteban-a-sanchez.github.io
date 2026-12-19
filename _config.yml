@@ -21,9 +21,8 @@
 title: Esteban Sanchez
 email: esteban.sanchez@ling-phil.ox.ac.uk
 description: >- # this means to ignore newlines until "baseurl:"
-  PhD candidate in linguistics at the University of Oxford, working on
-  semantics, pragmatics, and metaphor.
-tagline: "Linguistics, University of Oxford"
+  PhD candidate in Linguistics, Philology, and Phonetics at the University of Oxford.
+tagline: "Linguistics, Philology, and Phonetics, University of Oxford"
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://esteban-a-sanchez.github.io" # the base hostname & protocol for your site, e.g. http://example.com
 github_username:  Esteban-A-Sanchez
