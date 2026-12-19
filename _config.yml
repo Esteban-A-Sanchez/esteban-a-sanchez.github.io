@@ -26,6 +26,7 @@ tagline: "Linguistics, University of Oxford"
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://esteban-a-sanchez.github.io" # the base hostname & protocol for your site, e.g. http://example.com
 github_username:  Esteban-A-Sanchez
+google_scholar_id: 0P60ToEAAAAJ
 # Build settings
 theme: minima
 collections:
