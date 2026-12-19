@@ -121,3 +121,45 @@
   outline: 2px solid #333;
   outline-offset: 2px;
 }
+
+/* Cite (BibTeX) panel */
+.pub-cite[open] {
+  flex-basis: 100%;
+}
+
+.pub-cite summary {
+  display: inline-block;
+  list-style: none;
+  cursor: pointer;
+}
+
+.pub-cite summary::-webkit-details-marker {
+  display: none;
+}
+
+.pub-cite[open] summary {
+  background: #333;
+  color: #fff;
+}
+
+.pub-cite-panel {
+  margin-top: 10px;
+}
+
+.pub-bibtex {
+  font-size: 0.78rem;
+  line-height: 1.45;
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  padding: 10px 12px;
+  margin: 0 0 8px;
+  overflow-x: auto;
+  white-space: pre;
+}
+
+.pub-copy {
+  font-family: inherit;
+  cursor: pointer;
+}
+
