@@ -3,8 +3,6 @@ layout: default
 title: Talks
 permalink: /talks/
 ---
-<link rel="stylesheet" href="{{ "/assets/css/style.css" | relative_url }}">
-
 <h1 class="page-title">Talks</h1>
 
 {% assign groups = "invited|Invited Talks,conference|Conference Presentations,workshop|Workshops,colloquium|Colloquia,poster|Posters" | split: "," %}

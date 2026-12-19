@@ -3,8 +3,6 @@ layout: default
 title: Publications
 permalink: /publications/
 ---
-<link rel="stylesheet" href="{{ "/assets/css/style.css" | relative_url }}">
-
 <h1 class="page-title">Publications</h1>
 
 {% assign pubs = site.publications | sort: "year" | reverse %}

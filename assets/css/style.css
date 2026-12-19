@@ -236,3 +236,33 @@
     gap: 0;
   }
 }
+
+/* Compact footer */
+.site-footer {
+  padding: 18px 0;
+}
+
+.footer-compact {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 22px;
+  font-size: 15px;
+  color: #828282;
+}
+
+.footer-name {
+  color: #424242;
+}
+
+.footer-compact .social-media-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 22px;
+  margin: 0;
+}
+
+.footer-compact .social-media-list li + li {
+  padding-top: 0;
+}
+
