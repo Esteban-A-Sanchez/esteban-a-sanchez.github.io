@@ -175,3 +175,64 @@
   cursor: pointer;
 }
 
+/* Talks Page */
+.talk-list {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 20px 20px;
+}
+
+.talk-group-title {
+  font-size: 1.15rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #555;
+  margin: 24px 0 12px;
+}
+
+.talk-card {
+  margin-bottom: 16px;
+}
+
+.talk-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+}
+
+.talk-title {
+  font-size: 1.2rem;
+  line-height: 1.3;
+  margin-bottom: 6px;
+}
+
+.talk-date {
+  flex-shrink: 0;
+  font-size: 0.9rem;
+  color: #777;
+}
+
+.talk-event {
+  font-size: 0.95rem;
+  color: #555;
+  margin-bottom: 4px;
+}
+
+.talk-with {
+  font-size: 0.9rem;
+  color: #777;
+  margin-bottom: 0;
+}
+
+.talk-card .pub-actions {
+  margin-top: 12px;
+}
+
+@media screen and (max-width: 600px) {
+  .talk-header {
+    flex-direction: column;
+    gap: 0;
+  }
+}

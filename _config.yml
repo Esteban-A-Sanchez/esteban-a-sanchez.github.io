@@ -32,6 +32,8 @@ theme: minima
 collections:
   publications:
     output: false
+  talks:
+    output: false
 defaults:
   - scope:
       path: ""
