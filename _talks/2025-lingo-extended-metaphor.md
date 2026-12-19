@@ -10,7 +10,7 @@ date: 2025-06-01
 # Optional co-presenters, e.g. "with Jane Doe"
 with:
 # Optional links: slides, handout, abstract (a URL, or a file in assets/files/talks/)
-slides:
+slides: /assets/files/talks/lingo-2025-slides.pdf
 handout:
 abstract:
 ---

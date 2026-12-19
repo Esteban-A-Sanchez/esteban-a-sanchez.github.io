@@ -1,0 +1,1121 @@
+\documentclass[aspectratio=169,11pt]{beamer}
+
+% ============================================================
+% BASIC PACKAGES
+% ============================================================
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+
+% Math
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{mathtools}
+
+% Tables
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{multirow}
+
+% ============================================================
+% LINGUISTICS
+% ============================================================
+
+% Linguistic examples
+\usepackage{linguex}
+
+% Bibliography / citations
+\usepackage[
+    style=authoryear,
+    backend=biber
+]{biblatex}
+\addbibresource{bib_main.bib}
+% ============================================================
+% SDRT / DISCOURSE GRAPHS
+% ============================================================
+
+\usepackage{tikz}
+
+
+% ============================================================
+% BEAMER APPEARANCE
+% ============================================================
+
+\usetheme{default}
+
+\title{
+    Extended Metaphor:\\
+    Relating Metaphors in Discourse
+}
+
+\subtitle{LingO 2025: Oxford Postgraduate Conference in Linguistics}
+
+\author{Esteban Sanchez}
+
+\institute{University of Oxford}
+
+\date{June 2025}
+
+% ============================================================
+% DOCUMENT
+% ============================================================
+
+\begin{document}
+
+\begin{frame}
+    \titlepage
+\end{frame}
+
+% ============================================================
+% outline
+% ============================================================
+\begin{frame}{Outline}
+    \tableofcontents
+\end{frame}
+
+
+
+
+
+\section{Linguistic and non-linguistic theories of metaphor}
+% ============================================================
+% basic examples
+% ============================================================
+\begin{frame}{Basic examples}
+
+\ex. \textbf{Our piglet} is playing in the mud.
+
+\ex. The trees \textbf{laugh} in the wind.
+
+\ex. My phonology project \textbf{was a car crash}.
+
+\ex. I have a \textbf{burning} desire to never read Hegel again.
+
+\end{frame}
+
+% ============================================================
+% challenges for a theory of metaphor
+% ============================================================
+\begin{frame}{Properties of metaphor}
+
+    \textbf{Metaphorical sense embeds}
+    \ex. Juliet is not the sun.
+    
+    \ex. If its windy tonight, we will hear the trees laughing.
+
+    \textbf{Literal dependence or "lingering of the literal"}
+     \ex. When memories snow \\ And cover up the driveway \\ I shovel all those memories \\ Clear the path to drive to the store (Mitski, \textit{When Memories Snow})
+
+     \textbf{Juxtaposition}
+     \ex. The apparition of these faces in the crowd \\ Petals on a wet, black bough. (Ezra Pound, \textit{In a station on the Metro})
+
+\end{frame}
+
+\begin{frame}{Properties of metaphor}
+\textbf{The "emergent property problem"}
+\ex. John is a bulldozer. \parencite{WilsonCarston2008}
+
+\textbf{Lexical? constraints}
+\ex. John acquired/got/earned/gained/procured/stole/won a new lease of life.
+
+\ex. ??John hired/rented/ordered/fetched/gathered a new lease of life. 
+
+\begin{flushright}
+\parencite{asherMetaphor}
+\end{flushright}
+
+\end{frame}
+
+
+% ============================================================
+% Griceans
+% ============================================================
+\begin{frame}{Griceans \& neo-Griceans}
+
+\textcite{grice1975logic, martinich1984communication, searle1979expression}
+argue that metaphors convey additional content, typically called
+\textit{metaphorical content} (MC). MC is a conversational implicature. 
+
+\begin{center}
+John is a bulldozer.
+\end{center}
+
+
+\begin{center}
+$\Downarrow$
+\end{center}
+
+
+\begin{center}
+\textbf{MC:} John is stubborn.
+\end{center}
+
+
+\begin{itemize}
+    \item MC is speaker-intended.
+    \item MC is derived from conversational maxims.
+\end{itemize}
+
+\end{frame}
+
+\begin{frame}{Problems for a Gricean Account}
+
+\begin{itemize}
+
+    \item \textbf{No consistent maxim violation}
+    
+    as is the case with ``twice true metaphors"
+    
+    \item \textbf{No theory of feature selection}
+    
+    \textcite{searle1979expression}'s principles are explanatorily
+    vacuous: what one principle rules out, another permits.     \parencite{stern2000metaphor}.
+
+    \item \textbf{Not exhausted by speaker-intentions}
+    
+    ``Richard Nixon is a fish,'' poetic metaphors, religious
+    metaphors
+
+\end{itemize}
+
+\end{frame}
+
+
+% ============================================================
+% stern
+% ============================================================
+\begin{frame}{Stern's Semantic Account}
+
+\textcite{stern2000metaphor} analyses metaphors as a demonstrative/indexical
+hybrid. Drawing an analogy to Kaplan's \textit{DThat} operator (1989),
+he posits an \textit{MThat}[$\phi$] operator at logical form:
+
+{\small
+\begin{quote}
+\textbf{(MThat)} For every context $c$ and for every expression $\phi$,
+an occurrence of `MThat[$\phi$]' in a sentence $S$
+($= \ldots\text{MThat}[\phi]\ldots$) in $c$ directly expresses
+a set of properties $P$ presupposed to be \textit{m-associated} with
+$\phi$ in $c$, such that the proposition
+$\langle\ldots P\ldots\rangle$ is either true or false in the
+circumstance of $c$.
+\end{quote}
+
+\hfill \parencite[p.~115]{stern2000metaphor}
+}
+\end{frame}
+
+
+\begin{frame}{Stern's Semantic Account}
+
+\ex. The trees laugh in the wind.
+
+The hearer must disambiguate between possible logical forms:
+
+\ex.
+\a. \textit{MThat}[The trees] laugh in the wind.
+\b. The trees \textit{MThat}[laugh] in the wind.
+\c. The trees laugh \textit{MThat}[in the wind].
+\d. \textit{MThat}[The trees laugh] in the wind.
+\e. The trees \textit{MThat}[laugh in the wind].
+\f. \textit{MThat}[The trees] laugh \textit{MThat}[in the wind].
+
+The intended reading is (b), yielding
+$P = \{\mathrm{Shake(leaves)},\ldots\}$ as metaphorical content.
+
+\textbf{Challenges}
+    \begin{itemize}
+        \item MThat behaves like no other syntactic object \parencite{Wearing2006}
+        \item Unclear if there is any semantic evidence \parencite{Bezuidenhout2001-BEZMAW, Camp2005-CAMHSO}
+    \end{itemize}
+\end{frame}
+
+\begin{frame}{Relevance Theory}
+
+Relevance Theory (RT) \parencite{Bezuidenhout2001-BEZMAW,carston2010metaphor, Wearing2014Interpreting, SperberWilson2008, WilsonCarston2008, Carston2017} holds that utterances are ostensive stimuli that presuppose their own
+optimal relevance: maximal cognitive effect for minimal processing effort.
+
+Any utterance of a sentence $S$ in context $C$ generates:
+
+\begin{itemize}
+    \item \textbf{Explicature}: the asserted content after reference resolution,
+    disambiguation, and pragmatic modulation
+    \item \textbf{Strong implicatures}: contextual inferences that are saliently speaker-intended
+    \item \textbf{Weak implicatures}: contextual inferences that arise from
+    the interpretive process but are not strictly speaker-intended
+\end{itemize}
+
+\medskip
+
+The explicature is input into a \textbf{bidirectional inferential process}:
+
+\begin{center}
+\textbf{backwards inference} $\quad\leftrightarrow\quad$
+\textbf{forwards inference}
+\end{center}
+
+\begin{itemize}
+    \item Backwards inference adjusts the explicature
+    \item Forward inference generates the set of contextually warranted implicatures.
+\end{itemize}
+
+\end{frame}
+
+
+\begin{frame}{Metaphor in Relevance Theory}
+
+\begin{center}
+My phonology project was a car crash!
+\end{center}
+
+\begin{center}
+\textbf{Backwards inference}\\
+Pragmatic modulation of concept \textsc{car-crash} yields the ad-hoc concept \textsc{car-crash*}:
+
+\textbf{Explicature:} My phonology project was a car-crash$^*$.
+
+\medskip
+
+\textbf{Forward inference}
+\end{center}
+
+\begin{itemize}
+    \item \textbf{Strong implicature}: My phonology project went very badly.
+    \item \textbf{Weak implicatures}: the phonological analysis was a mess;
+    the arguments kept colliding; the whole thing was out of control; \ldots
+\end{itemize}
+
+\end{frame}
+
+\begin{frame}{Challenges}
+    In general, RT covers metaphor data decently well. Their conception of linguistic communication, however, faces independent challenges.
+
+\begin{itemize}
+    \item \textcite{camp2006contextualism} argues that metaphorical content behaves more like implicatures by RT's own definitions.
+    \item \textcite{CappelenLepore2005, AsherSDRT} challenge pragmatic enrichment and cognitive theories of \textit{what-is-said}.
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Non-Linguistic Theories of Metaphor}
+    \textcite{GarelloCarapezza2024} argued that the diversity of metaphor data and the inadequacy of all current theories support the conclusion that metaphor is not of natural kind. 
+    
+\end{frame}
+\begin{frame}{Non-Cognitivism}
+
+\begin{columns}[T]
+
+\column{0.7\textwidth}
+
+\textcite{davidson1978metaphors, lepore2010against} make the following claims:
+
+\begin{itemize}
+    \item Metaphorical utterances have no metaphorical meaning
+    beyond their literal meaning.
+
+    \item Metaphor does not have a ``definite cognitive content
+    that its author wishes to convey and that the interpreter must
+    grasp if he is to get the meaning.''
+
+    \item There can be no deterministic theory of metaphorical content.
+
+    \item Metaphor is an \textbf{imaginative use of a sentence} whose
+    intended effect is to make us notice a likeness: a way of
+    \textit{seeing-as}.
+\end{itemize}
+
+\column{0.3\textwidth}
+
+\centering
+\includegraphics[width=\textwidth]{sized-psm_v54_d328_optical_illusion_of_a_duck_or_a_rabbit_head.jpg}
+
+\end{columns}
+
+\end{frame}
+
+\begin{frame}{Conceptual Metaphor Theory}
+
+\textcite{lakoff1980metaphors, RomeroSoria1998Stylistic, RomeroSoria2014Relevance, Wearing2014Interpreting} argue that metaphor is a form of thought. They posit conceptual structures that map concepts from one domain onto concepts from another domain.
+
+\begin{center}
+\begin{tabular}{c@{\hspace{2.5cm}}c}
+\textbf{SOURCE: SUN} & \textbf{TARGET: Emotions} \\[0.5em]
+physical light & happiness / hope \\
+physical warmth & emotional warmth \\
+illumination & guidance / clarity \\
+centrality & importance \\
+life-giving power & emotional sustenance
+\end{tabular}
+
+\bigskip
+
+$\Downarrow$
+
+\textit{Juliet is the sun.}
+\end{center}
+
+\end{frame}
+
+\section{Extended metaphor}
+
+\begin{frame}{Extended Metaphor}
+
+\begin{columns}[T]
+
+\column{0.45\textwidth}
+
+\small
+\begin{quote}
+The fog comes\\
+on little cat feet.
+
+It sits looking\\
+over harbor and city\\
+on silent haunches\\
+and then moves on.
+\end{quote}
+
+\hfill --- Carl Sandburg, \textit{The Fog}
+
+\column{0.55\textwidth}
+
+\textbf{Non-cognitivism}
+
+\begin{itemize}
+    \item Extended metaphors are sustained ways of seeing from literal meaning alone
+\end{itemize}
+
+\medskip
+
+\textbf{Conceptualism}
+
+\begin{itemize}
+    \item Hearers perceive a extended metaphor when they link multiple metaphorical predicates to a single shared conceptual map.
+\end{itemize}
+
+\hfill \parencite{hobbs1990literature, stern2000metaphor}
+
+\end{columns}
+
+I will argue that extended metaphors:
+
+ (1) rely on metaphorical content
+ 
+ (2) is not just about using conceptual maps
+\end{frame}
+
+\begin{frame}{Novel Data}
+
+\begin{columns}[T]
+
+\column{0.48\textwidth}
+
+\ex.
+\a. The fog was a cat.
+\b. It jumped over the river.
+
+\ex.
+\a. The fog was a cat.
+\b. ?It licked its paws.
+
+\ex.
+\a. The cat was resting.
+\b. It licked its paws.
+
+
+
+\column{0.48\textwidth}
+
+\ex.
+\a. The fog was a cat.
+\b. It napped unbothered.
+\c. It licked its paws.
+
+\ex.
+\a. Her thoughts are tangled vines
+and his emotions are a dense jungle.
+
+\end{columns}
+
+\end{frame}
+
+
+
+
+\section{SDRT}
+
+
+\begin{frame}{The Architecture of SDRT}
+
+\small
+
+In SDRT, discourse is modeled using \textbf{Segmented Discourse
+Representation Structures (SDRSs)}, a dynamic semantic framework where
+interpretation depends on discourse structure
+\parencite{AsherSDRT}.
+
+\medskip
+
+\begin{columns}[T,onlytextwidth]
+
+\column{0.47\textwidth}
+
+\textbf{1. Logic of Information Content}
+
+\begin{itemize}
+    \item Represents and interprets discourse logical forms
+
+    \item A \textbf{Discourse Unit (DU)} is the semantic representation
+    of an eventuality description.
+
+    \medskip
+
+    \item A \textbf{Complex Discourse Unit (CDU)} consists of DUs
+    or other CDUs connected by discourse relations.
+
+    \medskip
+
+    \item \textbf{Discourse relations} are rhetorical connections
+    between DUs or CDUs that contribute to discourse coherence.
+\end{itemize}
+
+\column{0.47\textwidth}
+
+\textbf{2. Glue Logic}
+
+The glue logic determines the following logically dependent information:
+
+\begin{enumerate}
+    \item The (pragmatically preferred) values of certain underspecified conditions generated by the grammar;
+    \item Which discourse segments are rhetorically connected to which other discourse segments;
+    \item The values of the discourse relations.
+\end{enumerate}
+
+\end{columns}
+
+\end{frame}
+
+% \begin{frame}{SDRT: Basic Vocabulary}
+
+% \small
+
+% \begin{itemize}
+%     \item A \textbf{Discourse Unit (DU)} is the semantic representation
+%     of an eventuality description.
+
+%     \medskip
+
+%     \item A \textbf{Complex Discourse Unit (CDU)} is a structure in which
+%     one or more constituents (DUs or CDUs) are associated by one or more
+%     discourse relations.
+
+%     \medskip
+
+%     \item \textbf{Discourse relations} are rhetorical connections that
+%     link DUs or CDUs to create coherent discourse.
+% \end{itemize}
+
+% \end{frame}
+
+\begin{frame}{The Glue Logic}
+
+The Glue Logic determines which discourse relations hold between DUs by drawing inferences from \textbf{default rules}:
+
+\[
+A > B
+\]
+
+\begin{center}
+\textit{if A, then normally B}
+\end{center}
+
+\medskip
+
+The general form is:
+
+\[
+\bigl(
+?(\alpha,\beta,\lambda)
+\land
+\text{\textsc{info}}(\alpha,\beta,\lambda)
+\bigr)
+>
+R(\alpha,\beta,\lambda)
+\]
+
+\hfill \parencite{lascarides2007segmented}
+
+\end{frame}
+
+\begin{frame}{The Glue Logic: Elaboration}
+
+
+\medskip
+
+\textbf{Default rule} \parencite{AsherSDRT}
+
+\[
+\bigl(?(\alpha,\beta,\lambda)
+\land \textsc{subtype}_D(\alpha,\beta)\bigr)
+>
+\textsc{Elaboration}(\alpha,\beta,\lambda)
+\]
+
+\medskip
+
+\textbf{Spatiotemporal requirement} \parencite{Altshuler2022-ALTCAT-4}
+
+\[
+\textsc{Elaboration}(\alpha,\beta)
+\Rightarrow
+\textsc{part-of}(e_\alpha, e_\beta)
+\]
+
+\medskip
+
+\ex.
+\a. My dinner last night was very bad. \label{dinnerA}
+\b. I ate overcook chicken. \label{dinnerB}
+
+
+The second sentence specifies what made the dinner bad. Further, the event of eating
+overcooked chicken is part of the dinner event.
+\end{frame}
+
+
+\begin{frame}{Discourse Structure}
+
+\small
+
+\begin{columns}[T,onlytextwidth]
+
+\column{0.48\textwidth}
+
+\begin{itemize}
+    \item \textbf{Coordinating} relations, represented by a horizontal line, advance the narrative.
+
+
+    \item \textbf{Subordinating} relations, represented by a vertical line, do not advance the narrative and maintain or further specify topics.  
+
+
+    \item \textbf{Right Frontier:} the path from the most recently
+    attached node upwards.
+
+
+    \item \textbf{Right Frontier Constraint (RFC):} A new constituent
+    must attach somewhere on the Right Frontier
+    \parencite{Polanyi1988}.
+
+    \item The RF also constrains \textbf{anaphora resolution}. \textit{It} must refer to an eventuality description on the
+    Right Frontier.
+\end{itemize}
+
+\column{0.48\textwidth}
+
+\ex. \label{sdrtex}
+\a. Susan ate Mary's last slice of cake. \label{sdrta}
+\b. Mary cried. \label{sdrtb}
+\c. It was very annoying. \label{sdrtc}
+
+\medskip
+
+\begin{center}
+\begin{tikzpicture}
+    \node (A) at (0,0) {a};
+    \node (B) at (3,0) {b};
+    \node (C) at (3,-2) {c};
+
+    \draw[-] (A) -- (B) node [above,pos=0.5] {\textsc{Result}};
+    \draw[-] (B) -- (C) node [right,pos=0.5] {\textsc{Elaboration}};
+\end{tikzpicture}
+\end{center}
+
+\end{columns}
+
+\end{frame}
+
+\begin{frame}{Definite Descriptions}
+
+\begin{columns}[T,onlytextwidth]
+
+    \begin{column}{0.55\textwidth}
+
+        Definite descriptions are less restricted than pronouns.
+
+        \medskip
+
+        \begin{itemize}
+            \item Definite descriptions presuppose the existence of an entity
+            with particular descriptive content.
+            \item This allows them to access discourse referents off the
+            Right Frontier.
+        \end{itemize}
+
+        \medskip
+
+        \ex.
+        \a. Last night, I ate blue cheese. \label{cheeseA}
+        \b. Because of this, my stomach hurt. \label{cheeseB}
+        \c. The cheese was off. \label{cheeseC}
+
+    \end{column}
+
+    \begin{column}{0.40\textwidth}
+        \centering
+
+        \begin{tikzpicture}
+            \node (A) at (0,0) {a};
+            \node (B) at (2.5,0) {b};
+            \node (C) at (2.5,-2) {c};
+
+            \draw[-] (A) -- (B)
+                node [above,pos=0.5] {\textsc{Result}};
+            \draw[-] (B) -- (C)
+                node [right,pos=0.5] {\textsc{Elaboration}};
+        \end{tikzpicture}
+
+    \end{column}
+
+\end{columns}
+
+\end{frame}
+
+
+\begin{frame}{Discourse Relations and Topicality}
+
+\begin{itemize}
+    \item A discourse topic is \textbf{not omnipresent} in SDRT discourse structure: it is only present when required by certain discourse relations \parencite{topic}.
+
+    \medskip
+
+  
+
+    \item Relations such as \textsc{Narration} and \textsc{Background}
+    require their arguments to elaborate on a shared discourse topic
+    \parencite{topic, Altshuler2022-ALTCAT-4}.
+
+    \medskip
+
+      \item When required, a topic is represented as an ordinary
+    \textbf{Discourse Unit (DU)} in the logical form.
+
+    \medskip
+
+    \item Shared topics can be inferred when that topic is not explicitly stated in the discourse. 
+\end{itemize}
+
+\end{frame}
+
+\begin{frame}{Narration and Discourse Topics}
+
+\small
+
+\textsc{Narration} requires two things:
+
+\medskip
+
+\textbf{1. Spatiotemporal contiguity}
+
+\[
+\textsc{Narration}(\alpha,\beta)
+\iff
+\textsc{post}(e_\alpha) \approx \textsc{pre}(e_\beta)
+\]
+
+\hfill \parencite{AsherSDRT, Altshuler2022-ALTCAT-4}
+
+\smallskip
+
+\textbf{2. Elaboration of a shared topic}
+
+\[
+\textsc{Narration}(\alpha,\beta)
+\Rightarrow
+\exists \pi.\ 
+\textsc{Elaboration}([\alpha,\beta],\pi)
+\]
+
+\hfill \parencite{topic, Altshuler2022-ALTCAT-4}
+
+\medskip
+
+\begin{center}
+\begin{tikzpicture}
+    \node (A) at (0,0) {a};
+    \node (B) at (4,0) {b};
+    \node (T) at (2,1.8) {$\pi$};
+
+    \draw[-] (A) -- (B)
+        node [above,pos=0.5] {\textsc{Narration}};
+    \draw[-] (A) -- (T)
+        node [left,pos=0.5] {\textsc{Elaboration}};
+    \draw[-] (B) -- (T)
+        node [right,pos=0.5] {\textsc{Elaboration}};
+\end{tikzpicture}
+
+\smallskip
+{\footnotesize Structure of \textsc{Narration}$(a,b)$}
+\end{center}
+
+\end{frame}
+
+
+
+
+\begin{frame}{Topicality: an example}
+
+\ex.
+\a. Susan went shopping. She chopped the vegetables.
+\b. Susan was preparing dinner for a party. She went shopping. She chopped the vegetables.
+
+\medskip
+
+\begin{itemize}
+    \item In (a), the shared topic must be inferred from the two events.
+    \medskip
+    \item In (b), the topic is made explicit: \textit{things done preparing dinner for a party}. The subsequent events elaborate on this topic.
+\end{itemize}
+
+\medskip
+
+\end{frame}
+
+
+
+
+\section{Discourse relations and extended metaphor}
+
+\begin{frame}{Discourse Coherence and Metaphorical Interpretation}
+
+\textcite{hobbs1990literature, asherMetaphor} argue that discourse
+relations shape metaphorical interpretation.
+
+\medskip
+
+\ex. Mary is 5 foot 2 inches, but John is a giraffe! \label{contrast}
+
+\medskip
+
+\begin{itemize}
+    \item \textsc{Contrast} constrains metaphorical interpretation.
+    \item Here, the metaphor conveys that John is tall.
+\end{itemize}
+
+\end{frame}
+
+\begin{frame}{Generalizing}
+
+\ex. \label{DEF} For any two discourse units $S_1$ and $S_2$ such that $S_1$ and $S_2$ contain a metaphor,
+$S_2$ is said to metaphorically extend $S_1$ iff one of the following two conditions hold:
+\a. \textsc{Elaboration}($S_1$, $S_2$) holds. \label{DEFA}
+\b. $\exists\pi$.\textsc{Elaboration}($\pi$, $S_2$), where $\pi$ is a discourse topic. \label{DEFB}
+
+\medskip
+
+\end{frame}
+
+\begin{frame}{Elaboration and Metaphorical Content}
+
+\begin{columns}[T]
+
+\column{0.52\textwidth}
+
+\ex. \label{em1}
+\a. The fog was a cat. \label{em1a}
+\b. It jumped over the river. \label{em1b}
+
+
+\textbf{MC:} The fog was swift and agile.
+
+\column{0.48\textwidth}
+
+\begin{center}
+\begin{tikzpicture}
+    \node (A) at (0,0) {a};
+    \node (B) at (0,-1.5) {b};
+
+    \draw[-] (A) -- (B)
+        node [right,pos=0.5] {\textsc{Elaboration}};
+\end{tikzpicture}
+\end{center}
+
+\medskip
+
+\[
+\textsc{Elaboration}(a,b)
+\]
+
+\medskip
+
+\begin{itemize}
+    \item The second sentence narrows the interpretation
+    of the initial metaphor.
+
+\end{itemize}
+
+\end{columns}
+
+\end{frame}
+\begin{frame}{More Elaboration}
+
+\begin{columns}[T]
+
+\column{0.48\textwidth}
+
+\ex. \label{em2}
+\a. The fog was a cat. \label{em2a}
+\b. ?It licked its paws. \label{em2b}
+
+\medskip
+
+{\small It is unclear what (b) specifies about
+the fog being a cat, so
+\textsc{Elaboration}(\ref{em2a},\ref{em2b})
+cannot be established.}
+
+\column{0.48\textwidth}
+
+\ex.
+\a. The cat was resting.
+\b. It licked its paws.
+
+\medskip
+
+{\small The literal events support an
+\textsc{Elaboration} relation.}
+
+\end{columns}
+
+\end{frame}
+
+
+
+\begin{frame}{Narration and Metaphorical Extension}
+
+\begin{columns}[T]
+
+\column{0.52\textwidth}
+
+\ex. \label{em3}
+\a. The fog was a cat. \label{em3a}
+\b. It napped unbothered. \label{em3b}
+\c. It licked its paws. \label{em3c}
+
+\column{0.48\textwidth}
+
+\begin{center}
+    
+\begin{tikzpicture}
+    \node (A) at (2,2) {a};
+    \node (B) at (0,0) {b};
+    \node (C) at (4,0) {c};
+
+    \draw[-] (B) -- (A)
+        node [left,pos=0.5] {\scriptsize \textsc{Elaboration}};
+    \draw[-] (C) -- (A)
+        node [right,pos=0.5] {\scriptsize \textsc{Elaboration}};
+    \draw[-] (B) -- (C)
+        node [below,pos=0.5] {\scriptsize \textsc{Narration}};
+\end{tikzpicture}
+\end{center}
+
+\end{columns}
+
+\end{frame}
+
+\begin{frame}{Parallel}
+
+\begin{columns}[T]
+
+\column{0.48\textwidth}
+
+\ex.
+Her thoughts are tangled vines and his emotions are a dense jungle.
+
+\column{0.48\textwidth}
+
+\begin{itemize}
+    \item \textsc{Parallel} relates the two metaphors through shared semantic structure.
+    \item It does not require a shared discourse topic.
+    \item Neither metaphor extends the other.
+\end{itemize}
+
+\end{columns}
+
+\end{frame}
+
+\begin{frame}{Result}
+
+\begin{columns}[T]
+
+\column{0.48\textwidth}
+
+\ex.
+\a.The fog rushed in on agile cat feet.
+?Because of this, it became hungry.
+\b. The cat rushed in on agile cat feet.
+Because of this, it became hungry.
+
+\column{0.48\textwidth}
+
+\begin{itemize}
+    \item \textcite{Altshuler2022-ALTCAT-4} argue that
+    \textsc{Result} is established by a causal relation between
+    eventualities and does not contribute to topical structure.
+
+    \item Unlike (b), (a) is odd: it is unclear what the fog
+    becoming hungry could convey.
+\end{itemize}
+
+\end{columns}
+
+\end{frame}
+
+\begin{frame}{Consequence}
+
+\begin{columns}[T]
+
+\column{0.48\textwidth}
+
+\ex.
+If her thoughts are tangled vines, then his are a dense jungle.
+
+\column{0.48\textwidth}
+
+\begin{itemize}
+    \item Conditionals are typically analyzed as
+    \textsc{Consequence} in SDRT \parencite{AsherSDRT}.
+    \item Stojnić (2016) argues that a consequent can also
+    \textsc{Elaborate} on its antecedent.
+    \item If \textsc{Elaboration} is present, the consequent's
+    content is evaluated relative to the possibility introduced
+    by the antecedent.
+\end{itemize}
+
+\end{columns}
+
+\end{frame}
+
+
+\begin{frame}{Extended Metaphor: A Complex Example}
+
+\begin{columns}[T]
+\column{0.49\textwidth}
+
+\small
+\ex. \label{Ma}
+\a. In Martha's experience, depression was a toad that squatted wetly on your head.
+\b. Yet the unhappiness she had been living with for the last ten days was quite different.
+\c. It was frantic and aggressive.
+\d. It had sharp claws.
+\e. Martha began taking medication for her depression.
+\f. (Because of this), the creature has been subdued.
+
+\column{0.51\textwidth}
+
+\centering
+\begin{tikzpicture}[
+    every node/.style={font=\small},
+    scale=0.83, transform shape
+]
+\node (A) at (0,0) {a};
+\node (B) at (2,0) {b};
+\node (C) at (1,-1.4) {c};
+\node (D) at (3,-1.4) {d};
+\node (W) at (1.5,1.1) {$\omega$};
+\node (P) at (2,2.4) {$\pi$};
+\node (E) at (3.5,1.1) {e};
+\node (F) at (5,1.1) {f};
+
+\draw (A) -- (B)
+    node[midway,above] {\scriptsize Contrast};
+\draw (B) -- (C)
+    node[midway,left] {\scriptsize Elaboration};
+\draw (B) -- (D)
+    node[midway,right] {\scriptsize Elaboration};
+\draw (C) -- (D)
+    node[midway,below] {\scriptsize Parallel};
+
+\draw[dashed] (A) -- (W);
+\draw[dashed] (B) -- (W);
+\draw (W) -- (P)
+    node[midway,left] {\scriptsize Background};
+\draw (P) -- (E)
+    node[midway,right] {\scriptsize Elaboration};
+\draw (F) -- (E)
+    node[midway,above] {\scriptsize Result};
+\end{tikzpicture}
+
+\end{columns}
+
+\end{frame}
+
+\begin{frame}{Presupposition as a Route to Extension?}
+
+\begin{itemize}
+    \item ``The creature'' is a definite description. It presupposes a uniquely identifiable discourse referent.
+    \item Therefore, it is predicted that a pronoun should not be able to retrieve the metaphor:
+\end{itemize}
+
+\medskip
+
+\ex. 
+\a. (Because of this), the creature has been subdued.
+\b. (Because of this), it has been subdued.
+
+\medskip
+
+\begin{itemize}
+    \item The pronoun ``it'' seems acceptable, and may refer either to Martha's depression or to the creature.
+    \item On Asher's account, presuppositions are ordinary DUs that typically attach globally \parencite{AsherSDRT}.
+\end{itemize}
+
+\medskip
+\end{frame}
+
+\section{Conclusion}
+
+
+
+\begin{frame}{What's the moral of the story?}
+    \begin{itemize}
+        \item Non-cognitivism is burdened to explain how perspective taking or a way-of-seeing can both determine logical form and interpret it. 
+        \item Conceptual maps do not play an explanatory role in accounting for the extended metaphor. It will need to be seen if evidence for conceptual maps is better explained by discourse coherence or other linguistic mechanisms. 
+        \item Metaphor is not a type of phrase that intrinsically has additional meaning. Rather, metaphorical meaning is an inference we are predisposed to draw locally by demands of discourse coherence. 
+    \end{itemize}
+\end{frame}
+\begin{frame}[allowframebreaks]{References}
+\scriptsize
+    \printbibliography
+\end{frame}
+
+
+
+
+
+
+
+
+
+
+
+\end{document}
+
+
+
+% \begin{frame}{Semantic and Pragmatic Content}
+
+% \begin{center}
+% \begin{tikzpicture}
+%     \draw (0,0) circle (2.4cm);
+%     \draw (0.8,0) circle (1.8cm);
+
+%     \node at (-0.8,1.8) {\textbf{Pragmatic content}};
+%     \node at (0.8,1.15) {\textbf{What is said}};
+%     \node at (0.8,0.75) {\textbf{Explicature}};
+%     \node at (0.8,0) {\textbf{Semantic}};
+%     \node at (0.8,-0.4) {\textbf{content}};
+% \end{tikzpicture}
+% \end{center}
+
+% \end{frame}
