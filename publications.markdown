@@ -17,9 +17,22 @@ permalink: /publications/
       <em>{{ pub.journal }}</em>{% if pub.volume %} {{ pub.volume }}{% endif %}{% if pub.status %} · {{ pub.status }}{% elsif pub.year %} · {{ pub.year }}{% endif %}
     </p>
     {% assign abstract = pub.content | strip %}
-    {% if abstract != "" %}
+    {% assign abstract_text = abstract | strip_html | strip %}
+    {% assign word_limit = site.abstract_words | default: 50 %}
+    {% assign abstract_length = abstract_text | number_of_words %}
+    {% if pub.summary %}
+    <p class="pub-summary">{{ pub.summary }}</p>
+    {% elsif abstract_length > word_limit %}
+    <p class="pub-summary">{{ abstract_text | truncatewords: word_limit }}</p>
+    {% elsif abstract != "" %}
     <div class="pub-abstract">{{ abstract }}</div>
     {% endif %}
+    {% if abstract != "" %}{% if pub.summary or abstract_length > word_limit %}
+    <details class="pub-more">
+      <summary><span class="pub-more-closed">Read full abstract</span><span class="pub-more-open">Hide full abstract</span></summary>
+      <div class="pub-abstract">{{ abstract }}</div>
+    </details>
+    {% endif %}{% endif %}
     {% if pub.link or pub.pdf or pub.bibtex %}
     <div class="pub-actions">
       {% if pub.link %}<a class="pub-button" href="{{ pub.link }}" target="_blank" rel="noopener">View paper</a>{% endif %}

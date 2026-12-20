@@ -8,6 +8,13 @@ year: 2026
 link: https://doi.org/10.3765/sp.19.6
 # PDF: a full URL, or a file in assets/files/papers/ (e.g. /assets/files/papers/paper.pdf)
 pdf: https://semprag.org/index.php/sp/article/download/sp.19.6/3135
+# Optional: 2-3 sentence summary shown on the tile (the full abstract below stays one click away).
+# If omitted, the tile shows the first `abstract_words` words of the abstract (see _config.yml).
+summary: >-
+  This paper argues that extended metaphor is a linguistic phenomenon governed by discourse
+  structure, not a purely cognitive or imaginative one. Its patterns follow from constraints on
+  discourse relations and topicality in Segmented Discourse Representation Theory. Metaphorical
+  content therefore plays a role in discourse coherence, which conceptual maps alone cannot explain.
 # Optional: BibTeX shown by the "Cite" button
 bibtex: |
   @article{sanchez2026extended,

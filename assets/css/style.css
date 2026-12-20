@@ -262,3 +262,52 @@
   padding-top: 0;
 }
 
+/* Publication summary and expandable full abstract */
+.pub-summary {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #555;
+  margin-bottom: 8px;
+}
+
+.pub-more {
+  margin-bottom: 16px;
+}
+
+.pub-more summary {
+  display: inline-block;
+  list-style: none;
+  cursor: pointer;
+  font-size: 0.9rem;
+  color: #2a7ae2;
+}
+
+.pub-more summary::-webkit-details-marker {
+  display: none;
+}
+
+.pub-more summary:hover {
+  text-decoration: underline;
+}
+
+.pub-more summary::after {
+  content: " \25B8";
+}
+
+.pub-more[open] summary::after {
+  content: " \25BE";
+}
+
+.pub-more .pub-more-open,
+.pub-more[open] .pub-more-closed {
+  display: none;
+}
+
+.pub-more[open] .pub-more-open {
+  display: inline;
+}
+
+.pub-more .pub-abstract {
+  margin: 8px 0 0;
+}
+

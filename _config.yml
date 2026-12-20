@@ -30,6 +30,8 @@ google_scholar_id: 0P60ToEAAAAJ
 orcid_id: 0009-0004-6932-4465
 # Build settings
 theme: minima
+# Publication tiles show a paper's `summary`, or else the first N words of its abstract
+abstract_words: 50
 collections:
   publications:
     output: false
