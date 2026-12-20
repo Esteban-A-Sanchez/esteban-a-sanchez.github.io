@@ -20,19 +20,17 @@ permalink: /publications/
     {% assign abstract_text = abstract | strip_html | strip %}
     {% assign word_limit = site.abstract_words | default: 50 %}
     {% assign abstract_length = abstract_text | number_of_words %}
-    {% if pub.summary %}
+    {% if abstract != "" and pub.summary or abstract_length > word_limit %}
+    <div class="pub-abstract-block">
+      <p class="pub-summary">{% if pub.summary %}{{ pub.summary }}{% else %}{{ abstract_text | truncatewords: word_limit }}{% endif %}</p>
+      <div class="pub-abstract pub-abstract-full" hidden>{{ abstract }}</div>
+      <button type="button" class="pub-more-toggle" aria-expanded="false">Read full abstract</button>
+    </div>
+    {% elsif pub.summary %}
     <p class="pub-summary">{{ pub.summary }}</p>
-    {% elsif abstract_length > word_limit %}
-    <p class="pub-summary">{{ abstract_text | truncatewords: word_limit }}</p>
     {% elsif abstract != "" %}
     <div class="pub-abstract">{{ abstract }}</div>
     {% endif %}
-    {% if abstract != "" %}{% if pub.summary or abstract_length > word_limit %}
-    <details class="pub-more">
-      <summary><span class="pub-more-closed">Read full abstract</span><span class="pub-more-open">Hide full abstract</span></summary>
-      <div class="pub-abstract">{{ abstract }}</div>
-    </details>
-    {% endif %}{% endif %}
     {% if pub.link or pub.pdf or pub.bibtex %}
     <div class="pub-actions">
       {% if pub.link %}<a class="pub-button" href="{{ pub.link }}" target="_blank" rel="noopener">View paper</a>{% endif %}
@@ -55,6 +53,17 @@ permalink: /publications/
 </div>
 
 <script>
+  document.querySelectorAll('.pub-more-toggle').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var block = btn.closest('.pub-abstract-block');
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      block.querySelector('.pub-summary').hidden = !expanded;
+      block.querySelector('.pub-abstract-full').hidden = expanded;
+      btn.setAttribute('aria-expanded', String(!expanded));
+      btn.textContent = expanded ? 'Read full abstract' : 'Hide full abstract';
+    });
+  });
+
   document.querySelectorAll('.pub-copy').forEach(function (btn) {
     btn.addEventListener('click', function () {
       var text = btn.parentElement.querySelector('.pub-bibtex').textContent;
