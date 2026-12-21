@@ -1,0 +1,19 @@
+{%- comment -%} The next three talks in _talks/ dated today or later {%- endcomment -%}
+{%- assign cutoff = site.time | date: "%s" | minus: 86400 -%}
+{%- assign talks = site.talks | sort: "date" -%}
+{%- assign shown = 0 -%}
+{%- capture rows -%}
+{%- for talk in talks -%}
+{%- assign when = talk.date | date: "%s" | plus: 0 -%}
+{%- if when > cutoff and shown < 3 -%}
+{%- assign shown = shown | plus: 1 -%}
+<p class="talk-header"><span><a href="{{ "/talks/" | relative_url }}">{{ talk.title }}</a>, {{ talk.event }}</span> <span class="talk-date">{{ talk.date | date: "%B %Y" }}</span></p>
+{%- endif -%}
+{%- endfor -%}
+{%- endcapture -%}
+{%- if shown > 0 -%}
+<section class="home-section">
+<h2 class="talk-group-title">Upcoming</h2>
+{{ rows }}
+</section>
+{%- endif -%}

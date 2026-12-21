@@ -1,0 +1,19 @@
+{%- assign entries = site.research | sort: "order" -%}
+{%- if entries.size > 0 -%}
+<section>
+<h2 class="talk-group-title">Research</h2>
+{%- for item in entries -%}
+{%- assign body = item.content | strip -%}
+{%- if item.heading -%}
+{%- capture lead -%}<p><strong>{{ item.heading }}{% unless item.with %}.{% endunless %}</strong>{% if item.with %}, {{ item.with }}.{% endif %}{%- endcapture -%}
+{%- assign lead = lead | append: " " -%}
+{%- assign body = body | replace_first: "<p>", lead -%}
+{%- endif -%}
+{%- if item.status -%}
+{%- capture tail %} <span class="research-status">{{ item.status }}</span></p>{% endcapture -%}
+{%- assign body = body | append: "@@end" | replace: "</p>@@end", tail -%}
+{%- endif -%}
+{{ body }}
+{%- endfor -%}
+</section>
+{%- endif -%}

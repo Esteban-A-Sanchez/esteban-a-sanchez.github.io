@@ -4,3 +4,6 @@ _site
 .jekyll-metadata
 Gemfile.lock
 vendor
+
+# Private drafts: this repo is public, so nothing in here may be committed
+_research_private/
