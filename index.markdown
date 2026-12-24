@@ -5,7 +5,7 @@ layout: default
 
 ![Portrait of Esteban Sanchez](assets/images/portrait.jpeg)
 
-I'm a PhD (DPhil) student in Linguistics at the [University of Oxford](https://www.ling-phil.ox.ac.uk). I work broadly across formal semantics, pragmatics, and the philosophy of language.
+I'm a PhD (DPhil) student in Linguistics, Philology, and Phonetics at the [University of Oxford](https://www.ling-phil.ox.ac.uk). I work broadly across formal semantics, pragmatics, and the philosophy of language.
 
 I am interested in distinguishing grammar from inference, and in related puzzles such as telling ambiguity apart from underspecification. I think that grammar does more work than is typically assumed, and that inference enters linguistic communication only in constrained and principled ways. Much of my current work looks at this through metaphor. My [recent paper in *Semantics and Pragmatics*](https://doi.org/10.3765/sp.19.6) shows that extended metaphor is governed by discourse structure.
 
