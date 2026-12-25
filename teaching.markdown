@@ -1,9 +1,7 @@
 ---
 layout: default
-title: Teaching
+title: "Research & Teaching"
 permalink: /teaching/
-# Hidden from the nav for now; delete this line to show the tab
-nav: false
 ---
 <h1 class="page-title">{{ page.title | escape }}</h1>
 
