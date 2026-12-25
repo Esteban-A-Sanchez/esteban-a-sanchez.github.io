@@ -308,6 +308,12 @@
   white-space: nowrap;
 }
 
+.home-text {
+  text-align: justify;
+  -webkit-hyphens: auto;
+  hyphens: auto;
+}
+
 .home-section {
   margin-top: 36px;
 }
