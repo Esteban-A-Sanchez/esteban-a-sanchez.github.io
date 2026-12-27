@@ -14,7 +14,8 @@ summary: >-
   This paper argues that extended metaphor is a linguistic phenomenon governed by discourse
   structure, not a purely cognitive or imaginative one. Its patterns follow from constraints on
   discourse relations and topicality in Segmented Discourse Representation Theory. Metaphorical
-  content therefore plays a role in discourse coherence, which conceptual maps alone cannot explain.
+  content therefore contributes to discourse coherence, and conceptual mappings alone are not a
+  sufficient explanation of extended metaphor.
 # Optional: BibTeX shown by the "Cite" button
 bibtex: |
   @article{sanchez2026extended,
