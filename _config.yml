@@ -50,6 +50,11 @@ defaults:
       path: ""
     values:
       image: /assets/images/esteban-sanchez.jpg
+  # Google Search Console ownership file: keep it on the site, leave it out of the sitemap
+  - scope:
+      path: "google9a185e62ff879c75.html"
+    values:
+      sitemap: false
 
 # Exclude from processing.
 # The following items will not be processed, by default.
