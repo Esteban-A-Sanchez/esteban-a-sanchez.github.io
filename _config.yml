@@ -49,7 +49,7 @@ defaults:
   - scope:
       path: ""
     values:
-      image: /assets/images/esteban-sanchez.jpg
+      image: /assets/images/esteban-sanchez-portrait.jpg
   # Google Search Console ownership file: keep it on the site, leave it out of the sitemap
   - scope:
       path: "google9a185e62ff879c75.html"

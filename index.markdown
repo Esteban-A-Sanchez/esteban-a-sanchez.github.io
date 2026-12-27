@@ -3,7 +3,7 @@ layout: default
 ---
 <h1 class="visually-hidden">{{ site.title }}</h1>
 
-<img class="home-portrait" src="{{ "/assets/images/esteban-sanchez.jpg" | relative_url }}" alt="Portrait of Esteban Sanchez" width="1200" height="1600">
+<img class="home-portrait" src="{{ "/assets/images/esteban-sanchez-portrait.jpg" | relative_url }}" alt="Portrait of Esteban Sanchez" width="1800" height="2400">
 
 I am a PhD student in Linguistics, Philology, and Phonetics at the [University of Oxford](https://www.ling-phil.ox.ac.uk). I work on formal semantics, pragmatics, and the philosophy of language.
 
