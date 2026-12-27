@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Talks
+description: "Talks by Esteban Sanchez, PhD student in Linguistics at the University of Oxford."
 permalink: /talks/
 ---
 <h1 class="page-title">Talks</h1>

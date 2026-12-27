@@ -316,6 +316,43 @@
   white-space: nowrap;
 }
 
+/* Portrait to the right of the text; above it on narrow screens */
+.home-intro {
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: flex-start;
+  gap: 40px;
+}
+
+.home-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.home-text > :last-child {
+  margin-bottom: 0;
+}
+
+.home-portrait {
+  flex: none;
+  width: 270px;
+  height: auto;
+  margin-top: 5px;
+  border-radius: 10px;
+}
+
+@media screen and (max-width: 700px) {
+  .home-intro {
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .home-portrait {
+    width: 220px;
+    margin: 0 auto;
+  }
+}
+
 .home-section {
   margin-top: 36px;
 }

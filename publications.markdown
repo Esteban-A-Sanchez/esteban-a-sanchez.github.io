@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Publications
+description: "Publications by Esteban Sanchez, PhD student in Linguistics at the University of Oxford."
 permalink: /publications/
 ---
 <h1 class="page-title">Publications</h1>

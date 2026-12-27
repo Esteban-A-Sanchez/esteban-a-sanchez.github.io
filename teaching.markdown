@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Research & Teaching"
+description: "Research and teaching by Esteban Sanchez, PhD student in Linguistics at the University of Oxford."
 permalink: /teaching/
 ---
 <h1 class="page-title">{{ page.title | escape }}</h1>

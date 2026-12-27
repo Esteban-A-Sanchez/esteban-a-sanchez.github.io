@@ -21,7 +21,8 @@
 title: Esteban Sanchez
 email: esteban.sanchez@ling-phil.ox.ac.uk
 description: >- # this means to ignore newlines until "baseurl:"
-  PhD student in Linguistics, Philology, and Phonetics at the University of Oxford.
+  Esteban Sanchez is a PhD student in Linguistics, Philology, and Phonetics at the
+  University of Oxford, working on formal semantics, pragmatics, and the philosophy of language.
 tagline: "Linguistics, University of Oxford"
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://esteban-a-sanchez.github.io" # the base hostname & protocol for your site, e.g. http://example.com
@@ -30,6 +31,9 @@ google_scholar_id: 0P60ToEAAAAJ
 orcid_id: 0009-0004-6932-4465
 # Build settings
 theme: minima
+# Writes sitemap.xml and robots.txt for search engines
+plugins:
+  - jekyll-sitemap
 # Publication tiles show a paper's `summary`, or else the first N words of its abstract
 abstract_words: 50
 collections:
@@ -45,7 +49,7 @@ defaults:
   - scope:
       path: ""
     values:
-      image: /assets/images/portrait.jpeg
+      image: /assets/images/esteban-sanchez.jpg
 
 # Exclude from processing.
 # The following items will not be processed, by default.
